@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Created: 2025-09-16T20:46:02 PST
+# Created: 2026-12-15T11:40:57 PST
 recipes = {
 	0: {
 		12806: {19680: 2},  # Copper Hook

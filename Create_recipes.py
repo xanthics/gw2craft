@@ -78,6 +78,7 @@ def parse_recipes(recipes):
 	# key is item_id
 	bad_recipes = [36081, 36080, 36077, 36076, 36074, 95277,
 	               95520, 95534,  # Longevity Noodles - Account bound recipe only from New Years
+				   110192, # Shining Ward Weapon Shard
 	               ]
 
 	# Recipes learned from Master Craftsmen that we still want to consider
@@ -99,8 +100,11 @@ def parse_recipes(recipes):
 					24543, 24496, 24544, 24497, 24545, 24498, 24499]
 
 	# Karma and account bound items that we don't want to save the recipe of items that use
-	# Charged Quartz Crystal, Sun Beads, Obsidian Shard, Essence of Luck, Essence of Luck, Essence of Luck, Essence of Luck, Essence of Luck
-	bad_karma = set([43772, 43773, 19717, 19925, 45175, 45176, 45177, 45178, 1000721] + list(range(49424, 49441)))
+	bad_karma = set([43772, 43773, 19717, 19925, # Charged Quartz Crystal, Quartz Crystal, Sun Beads, Obsidian Shard,
+					 45175, 45176, 45177, 45178, # Essence of Luck
+					 109459, 105686, 106385, 110156, # Shadowstone Fragment, Raw Enchanting Stone, Chromatic Sap, Shadowstone Research Data
+					 1000721, # Super Cloud
+					 ] + list(range(49424, 49441))) # Agony Infusion 1 - 18
 
 	crafts = {'Weaponsmith': {}, 'Chef': {}, 'Chef_karma': {}, 'Huntsman': {},
 			  'Armorsmith': {}, 'Jeweler': {}, 'Artificer': {}, 'Tailor': {},
